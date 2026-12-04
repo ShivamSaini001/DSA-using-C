@@ -59,6 +59,65 @@
 | 8. | Example: 0/1 Knapsack, LCS.	| Example: Fractional Knapsack, Prim's, Kruskal's. | 
 
 
+## Breadth First Search (BFS) Technique?
+
+- Breadth First Search (BFS) is a graph traversal technique used to visit all the vertices of a graph.
+- In BFS, we start from a source vertex and visit all its **adjacent (neighbouring) vertices first**, then move to the next level of vertices.
+- BFS uses a **Queue (FIFO – First In First Out)** data structure.
+
+### Characteristics of BFS
+1. It visits vertices level by level.
+2. It uses a Queue data structure.
+3. It starts from a selected source vertex.
+4. It visits all adjacent vertices before moving to the next level.
+5. It uses a visited array to avoid visiting the same vertex again.
+6. It can find the shortest path in an unweighted graph.
+
+### Time and Space Complexity
+Let:
+- V = Number of vertices.
+- E = Number of edges.
+
+|Complexity |	Value|
+|-----------|------|
+|Time Complexity (Adjacency List)	| `O(V+E)` |
+|Time Complexity (Adjacency Matrix)	| `O(V^2)` |
+|Space Complexity	| `O(V)` |
+
+## Depth First Search (DFS) Technique
+
+- Depth First Search (DFS) is a graph traversal technique used to visit all the vertices of a graph.
+- In DFS, we start from a source vertex and go as deep as possible along one path before backtracking to visit other unvisited vertices.
+- DFS uses a **Stack (LIFO – Last In First Out)** data structure. It can also be implemented using recursion.
+
+### Characteristics of DFS
+1. It visits vertices by going as deep as possible.
+2. It uses a Stack data structure.
+3. It starts from a selected source vertex.
+4. It uses backtracking when no unvisited adjacent vertex is available.
+5. It uses a visited array to avoid visiting the same vertex again.
+6. It can be implemented using recursion or an explicit stack.
+
+### Time and Space Complexity
+Let:
+- V = Number of vertices.
+- E = Number of edges.
+
+|Complexity |	Value|
+|-----------|------|
+|Time Complexity (Adjacency List)	| `O(V+E)` |
+|Time Complexity (Adjacency Matrix)	| `O(V^2)` |
+|Space Complexity	| `O(V)` |
 
 
+### Difference Between BFS and DFS
+
+| BFS	| DFS | 
+|-----|-----|
+| Breadth First Search	| Depth First Search | 
+| Visits vertices level by level.	| Visits vertices depth by depth.  | 
+| Uses Queue (FIFO).	| Uses Stack (LIFO). | 
+| Finds shortest path in an unweighted graph.	| Detecting cycles in a graph. | 
+| Uses more memory in some wide graphs.	| Uses more memory in some deep graphs. | 
+| Uses level-wise traversal.	| Uses backtracking. | 
 
