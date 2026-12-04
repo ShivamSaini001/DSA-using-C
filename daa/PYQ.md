@@ -330,6 +330,37 @@ Two important algorithms are:
 ```
 
 
+## Binary Search Tree (BST)
+
+- A Binary Search Tree (BST) is a type of binary tree in which each node has at most two children (left child and right child).
+- It follows a special rule:
+    1. All values in the left subtree are smaller than the root node.
+    2. All values in the right subtree are greater than the root node.
+    3. The left and right subtrees must also follow the BST property.
+
+
+### Characteristics of BST
+1. Each node has at most two children.
+2. The left subtree contains smaller values than the root.
+3. The right subtree contains greater values than the root.
+4. Duplicate values are generally not allowed in a basic BST.
+5. Searching is faster than linear search when the tree is reasonably balanced.
+6. Inorder traversal of BST gives values in sorted order.
+
+### Operations of BST
+**1. Insertion:** Adding a new node to the BST.  
+**2. Searching:** Finding a particular value in the BST.  
+**3. Deletion:** Removing a node from the BST.  
+**4. Traversal:** Visiting all nodes of the BST.  
+
+### Time Complexity
+
+| Operation	| Average Case	| Worst Case | 
+|-----------|---------------|------------|
+| Searching	| O(log n)	| O(n) | 
+| Insertion	| O(log n)	| O(n) | 
+| Deletion	| O(log n)	| O(n) | 
+
 
 
 
