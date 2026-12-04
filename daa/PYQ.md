@@ -215,3 +215,122 @@ Step-8: Stop
 **Time and Space Complexity**
 - Time Complexity: `O(V^3)`
 - Space Complexity: `O(V^2)`
+
+
+## Spanning Tree and Minimum Spanning Tree (MST)
+
+### Spanning Tree
+- A Spanning Tree of a connected graph `G(V,E)` is a subgraph that contains all the vertices of the original graph and has no cycle.
+- In simple words, a spanning tree connects all vertices of a graph without forming any cycle.
+
+**Characteristics of Spanning Tree:**
+1. It contains all vertices of the original graph.
+2. It does not contain any cycle.
+3. It is always connected.
+4. If a graph has `V` vertices, its spanning tree contains exactly `V-1` edges.
+5. A graph can have more than one spanning tree.
+
+### Minimum Spanning Tree (MST)
+- A Minimum Spanning Tree (MST) is a spanning tree of a connected, weighted, undirected graph that has the minimum total edge weight among all possible spanning trees.
+- In simple words, MST connects all vertices with the minimum possible total cost without forming any cycle.
+
+**Characteristics of Minimum Spanning Tree:**
+1. It contains all vertices of the graph.
+2. It does not contain any cycle.
+3. It contains exactly `V-1` edges.
+4. It has the minimum total edge weight.
+5. A graph may have more than one MST if multiple edges have equal weights.
+
+### Algorithms Used to Find MST
+
+Two important algorithms are:  
+**1. Prim's Algorithm:** Starts from any vertex and selects the minimum-weight edge to add a new vertex.  
+**2. Kruskal's Algorithm:** Selects edges in increasing order of weight without forming a cycle.
+
+
+## Prim's Algorithm to Find Minimum Spanning Tree (MST)
+
+- Prim's Algorithm is a `Greedy Algorithm` used to find the Minimum Spanning Tree (MST) of a connected, weighted and undirected graph.
+- It starts from any vertex and repeatedly selects the minimum-weight edge that connects a visited vertex to an unvisited vertex.
+- It continues until all vertices are connected.
+
+### Algorithm
+
+```
+    PRIM(Graph, NumberOfVertices)
+    
+    Step-1: Start.
+    
+    Step-2: Select any starting vertex.
+    
+    Step-3: Mark the starting vertex as visited.
+    
+    Step-4: Set TotalCost = 0.
+            Set NumberOfSelectedEdges = 0.
+    
+    Step-5: Find the minimum weight edge that connects
+            a visited vertex to an unvisited vertex.
+    
+    Step-6: Add the selected edge to MST.
+    
+    Step-7: Mark the new vertex as visited.
+    
+    Step-8: Add the weight of selected edge to TotalCost.
+    
+    Step-9: Increase NumberOfSelectedEdges by 1.
+    
+    Step-10: Repeat Step-5 to Step-9 until
+             NumberOfSelectedEdges = NumberOfVertices - 1.
+    
+    Step-11: Print MST and TotalCost.
+    
+    Step-12: Stop.
+```
+
+
+## Kruskal's Algorithm to Find Minimum Spanning Tree (MST)
+
+- Kruskal's Algorithm is a Greedy Algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted and undirected graph.
+- It selects edges in increasing order of their weights (smallest weight first) and adds them to the MST if they do not form a cycle.
+- The process continues until exactly `V-1` edges are selected.
+- Uses `Union-Find` to detect cycles.
+
+### Algorithm
+
+```
+    KRUSKAL(Graph, NumberOfVertices, NumberOfEdges)
+    
+    Step-1: Start.
+    
+    Step-2: Sort all edges in increasing order of weight.
+    
+    Step-3: Initialize MST as an empty set.
+    
+    Step-4: Set TotalCost = 0.
+    
+    Step-5: Set NumberOfSelectedEdges = 0.
+    
+    Step-6: Select the smallest-weight edge from the sorted edges.
+    
+    Step-7: Check whether adding this edge forms a cycle.
+    
+    Step-8: If it does not form a cycle:
+            a) Add the edge to MST.
+            b) Add its weight to TotalCost.
+            c) Increase NumberOfSelectedEdges by 1.
+    
+    Step-9: If NumberOfSelectedEdges = NumberOfVertices - 1,
+            then go to Step-11.
+    
+    Step-10: Go to Step-6 and select the next smallest edge.
+    
+    Step-11: Print MST and TotalCost.
+    
+    Step-12: Stop.
+```
+
+
+
+
+
+
