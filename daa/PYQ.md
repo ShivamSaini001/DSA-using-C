@@ -121,3 +121,50 @@ Let:
 | Uses more memory in some wide graphs.	| Uses more memory in some deep graphs. | 
 | Uses level-wise traversal.	| Uses backtracking. | 
 
+
+## Dijkstra's Algorithm – Single Source Shortest Path Problem
+
+Dijkstra's algorithm is a **Greedy Algorithm** used to find the shortest path from a single source vertex to all other vertices in a weighted graph.
+- It works on directed and undirected graphs.
+- It supports positive edge weights and zero-weight edges.
+- It does not work correctly with negative edge weights.
+- It finds the minimum distance from the source vertex to every other vertex.
+- 
+**Example:** Finding the shortest distance from one city to all other cities in a road network.
+
+### Algorithm
+
+**Input:**
+- A weighted graph \(G=(V,E)\).
+- A source vertex \(S\).
+
+**Output:**
+- Shortest distance from source vertex \(S\) to every other vertex.
+
+```
+    DIJKSTRA(G, source)
+    
+    Step-1: Start
+    Step-2: Set distance of all vertices = INFINITY.
+    Step-3: Set visited of all vertices = FALSE.
+    
+    Step-4: Set distance[source] = 0.
+    
+    Step-5:  Repeat V times:
+    
+          a. Find the unvisited vertex u
+             having the smallest distance.
+    
+          b. Mark u as visited.
+    
+          c. For each adjacent vertex v of u:
+    
+                If v is not visited AND
+                   distance[u] + weight(u,v) < distance[v]
+    
+                Then:
+                   distance[v] = distance[u] + weight(u,v).
+    
+    Step-6:  Print the shortest distances.
+    Step-7:  Stop.
+```
