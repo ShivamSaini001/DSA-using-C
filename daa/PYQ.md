@@ -168,3 +168,50 @@ Dijkstra's algorithm is a **Greedy Algorithm** used to find the shortest path fr
     Step-6:  Print the shortest distances.
     Step-7:  Stop.
 ```
+
+## Floyd's Algorithm (All-Pairs Shortest Path)
+
+- Floyd's Algorithm is a Dynamic Programming algorithm used to find the shortest distance between **every pair of vertices** in a weighted graph.
+- It checks whether a shorter path exists between two vertices by using another vertex as an intermediate vertex.
+- **Example:** Finding the shortest distance between all cities in a road network.
+
+### Characteristics of Floyd's Algorithm
+1. It is based on the Dynamic Programming approach.
+2. It finds the shortest paths between all pairs of vertices.
+3. It works with directed and undirected weighted graphs.
+4. It supports negative edge weights but does not support negative weight cycles.
+5. It uses an adjacency matrix to store distances.
+6. It updates distances by considering intermediate vertices.
+
+### Algorithm
+
+```
+FLOYD(W, n)
+
+Step-1: Start
+
+Step-2: Copy weight matrix W into distance matrix D.
+
+Step-3: For k = 1 to n:
+
+Step-4:     For i = 1 to n:
+
+Step-5:         For j = 1 to n:
+
+Step-6:             D[i][j] = MIN(D[i][j], D[i][k] + D[k][j])
+
+Step-7: Print the final distance matrix D.
+
+Step-8: Stop
+```
+
+**Explanation**
+- k ➡ Intermediate vertex.
+- i ➡ Source vertex.
+- j ➡ Destination vertex.
+- D[i][j] ➡ Current shortest distance from i to j.
+- D[i][k] + D[k][j] ➡ Distance through intermediate vertex k.
+
+**Time and Space Complexity**
+- Time Complexity: `O(V^3)`
+- Space Complexity: `O(V^2)`
