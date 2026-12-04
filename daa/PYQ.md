@@ -2,7 +2,8 @@
 
 ## Characteristics of Dynamic Programming and Difference Between Dynamic Programming and Greedy Approach?
 **Ans.**   
-**Dynamic Programming:** Dynamic Programming is an algorithm technique in which a big problem is divided into smaller subproblems. The results of smaller problems are stored and reused to avoid solving the same problem again and again.
+### Dynamic Programming:
+- Dynamic Programming is an algorithm technique in which a big problem is divided into smaller subproblems. The results of smaller problems are stored and reused to avoid solving the same problem again and again.
 
 **Examples:**
 - 0/1 Knapsack Problem
@@ -13,19 +14,36 @@
 
 ### Characteristics of Dynamic Programming
 
-**1. Breaking into smaller problems:** A big problem is divided into smaller problems to make it easier to solve.
-
-**2. Overlapping Subproblems:** The same smaller problems may occur again and again.
-
-**3. Storing Results:** It stores the results of solved problems in an array or table.
-
-**4. Avoids Repeated Work:** It uses stored results instead of calculating them again.
-
-**5. Optimal Solution:** It finds the best possible solution when the problem is correctly formulated.
-
-**6. Two Approaches:** It can be implemented using:
+**1. Breaking into smaller problems:** A big problem is divided into smaller problems to make it easier to solve.  
+**2. Overlapping Subproblems:** The same smaller problems may occur again and again.  
+**3. Storing Results:** It stores the results of solved problems in an array or table.  
+**4. Avoids Repeated Work:** It uses stored results instead of calculating them again.  
+**5. Optimal Solution:** It finds the best possible solution when the problem is correctly formulated.  
+**6. Two Approaches:** It can be implemented using:  
 - Memoization (Top-Down Approach).
 - Tabulation (Bottom-Up Approach).
+
+
+### Greedy Approach:
+- Greedy Approach is an algorithm design technique in which we select the best possible option at each step to get the final solution.
+- It makes decisions based on the current situation without considering all future possibilities. Once a decision is made, it is generally not changed.
+
+**Examples:**
+- Dijkstra's Algorithm
+- Prim's Algorithm
+- Kruskal's Algorithm
+- Fractional Knapsack Problem
+- Huffman Coding
+
+### Characteristics of Greedy Approach
+**1. Greedy Choice:** It always selects the best available option at each step.  
+**2. Local Optimal Choice:** It makes the best decision for the current situation without considering the complete problem.  
+**3. No Backtracking:** Once a decision is made, it generally does not change or go back to previous decisions.  
+**4. Step-by-Step Solution:** It builds the final solution one step at a time.  
+**5. Simple and Fast:** Greedy algorithms are generally easy to understand and take less execution time.  
+**6. Optimal Solution:** It gives the best overall solution when the problem satisfies the greedy-choice property and optimal substructure.  
+**7. Feasible Solution:** At every step, it selects an option that follows the given problem's conditions.  
+
 
 ### Difference Between Dynamic Programming and Greedy Approach
 
